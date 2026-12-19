@@ -6,7 +6,7 @@
 
 Unity and Cocos Creator developer with 5+ years in game development, and native iOS development before that. I have worked on live hits with hundreds of millions of installs and built 15+ prototypes, from first idea to store build.
 
-**Contact:** [Telegram @Jackvo26](https://t.me/Jackvo26)
+**Contact:** [Telegram @Jackvo26](https://t.me/Jackvo26) · **CV:** [PDF in English](Antonij_Malykhin_CV_EN.pdf), [PDF in Russian](Antonij_Malykhin_CV_RU.pdf)
 
 ## Highlights
 
@@ -78,7 +78,7 @@ A picture is cut into pieces and shuffled. Swap the pieces, and the ones that fi
 
 ### Secrets of the Past
 
-**Match-3** · Rightway Games
+**Match-3** · Cocos Creator · Rightway Games
 
 - Ported the game from Facebook (web) to Android and released it on RuStore, Huawei AppGallery, Xiaomi GetApps, Bazaar and Facebook Gaming in about a month.
 - Wrote native Kotlin code for in-app purchases and payment handling in each store.
@@ -98,6 +98,12 @@ A picture is cut into pieces and shuffled. Swap the pieces, and the ones that fi
 
 - Built the whole playable: a runner where you escape from the police.
 - Fitted the build into 3.9 MB.
+
+### Fighting game at MARS12
+
+**Fighting** · Unity, Universal Fighting Engine
+
+- Built UI, added new fighter skins, tested the game and fixed bugs.
 
 ### Other games I supported at Ollie Games
 

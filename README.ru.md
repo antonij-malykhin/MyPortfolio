@@ -6,7 +6,7 @@
 
 Разработчик на Unity и Cocos Creator: 5+ лет в геймдеве, до этого нативная iOS-разработка. Работал над живыми хитами с сотнями миллионов установок и сделал 15+ прототипов, от идеи до сборки в сторе.
 
-**Связь:** [Telegram @Jackvo26](https://t.me/Jackvo26)
+**Связь:** [Telegram @Jackvo26](https://t.me/Jackvo26) · **Резюме:** [PDF на русском](Antonij_Malykhin_CV_RU.pdf), [PDF на английском](Antonij_Malykhin_CV_EN.pdf)
 
 ## Главное
 
@@ -78,7 +78,7 @@
 
 ### Secrets of the Past
 
-**Три в ряд** · Rightway Games
+**Три в ряд** · Cocos Creator · Rightway Games
 
 - Портировал игру с Facebook (веб) на Android и примерно за месяц выпустил в RuStore, Huawei AppGallery, Xiaomi GetApps, Bazaar и Facebook Gaming.
 - Написал нативный код на Kotlin для внутриигровых покупок и обработки платежей в каждом сторе.
@@ -98,6 +98,12 @@
 
 - Сделал playable целиком: раннер, в котором игрок уходит от полиции.
 - Уложил билд в 3,9 МБ.
+
+### Файтинг в MARS12
+
+**Файтинг** · Unity, Universal Fighting Engine
+
+- Верстал UI, добавлял новые скины бойцов, тестировал игру и исправлял баги.
 
 ### Другие игры, которые поддерживал в Ollie Games
 
