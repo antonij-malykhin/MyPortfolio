@@ -1,77 +1,267 @@
-# MyPortfolio
-# A list of games I've developed:
+# Antonij Malykhin — Game Developer
 
-## 1) Constructor Factory
-### https://apkcombo.com/constructor-factory/constructor.factory.bricks/
+**English** · [Русский](README.ru.md)
 
-![alt text](https://play-lh.googleusercontent.com/we1_zQmTN9oFoakzPDtydW4Mlhv0ZASwMM0oA-2UHdkn0mgQePV3X4heI129VCQSKoM=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/R4x9yBFjs4HvOkoGzy11RUUU1DsYbbCCamHNDwtwI81g_ljBkPDemBQUpwhyRcAziQ=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/PUQe7qTEKpPyQrqhATAJVlL_ac_Ux9eAV6kcuWxqlX7LPkqBWpi76gR4BIYzVIxgWRM=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/mDXFkNr0OBoALEgJLD7HdanCMpMTgU_HP8SO-L9E8FsJtacDig_K0EDGZ9oQZKPJ4y4=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/qPhxZdgM2IOFfwqx2ZTj3GhoCR1CgCE5yzyNmGBAUowqin0uHz43ENI9vkNVfaaLqbML=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/AQoiHgBFqXKNafAqxWHpsdPd2kDk7pXM7UudFhCknHnqvzNu5VZlkYe2iXhuU7dj5w=w1024-h768-rw)
+![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Cocos Creator](https://img.shields.io/badge/Cocos_Creator-55C2E1?style=flat-square&logo=cocos&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-## 2) Seek and Fit Puzzle
-### https://apkcombo.com/seek-and-fit-puzzle/com.mistplay.puzzle/
+Unity and Cocos Creator developer with 5+ years in game development, and native iOS development before that. I have worked on live hits with hundreds of millions of installs and built 15+ prototypes, from first idea to store build.
 
-![alt text](https://play-lh.googleusercontent.com/4q3IRH_7_tridTJaVoEuioxlro7gIezVSgE8LUX6PnC4D_5K8bnh1OlZ-b5sUNTCFFOA=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/Z4J6fs3essC0zjzAsWl6N31zhokyqkgUrHMR-qecTWW-k28XTHntS52cYXStMmBvxg=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/_o0B-ppnU2FtJoMiD3maheUtlqXafb7Z_-6My4fRqAmvXajPPzaZEUHXfdgtxLn3We0=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/katgVARbU8Qdf0ht3xxj-1Y0Vik_4fNb2uOscQfSpkmi1QQUxvktyaU67sOyKJuHOls=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/S-tMnU9Yfdyk1V7FpjFefY9e1sx2wjpm6jYzoIZxp7oCaJCMPYEnyg-K9KmiqklCKOA=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/rs8gbqa1423o6Td6PDV_C09ccx3OQ4r31Ceuvx8joR2RV1A9421xEb4q8TLQ4pM3pISy=w1024-h768-rw)
+**Contact:** [Telegram @Jackvo26](https://t.me/Jackvo26)
 
-## 3) Healthy Food Sim
-### https://apkcombo.com/healthy-food-sim/healthy.food.sim/
+## Highlights
 
-![alt text](https://play-lh.googleusercontent.com/-N5TQicyeX1aBkWaLg1CqRIPo9quMidy_YKyy8i7pJa-rYTMmiAncs5W8J9OqWsLst4=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/O-O4haJQ3dr6DYlSQ987Q95OTl-2Zyem1rg2YAFONe370UprOO9vUexzAXnVR1dwehA=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/kjT36yYcGkgFRODL-3LUVI4qwBrqKEUBGmuGPRfm6PXAMmWF46ezfiw7UlJMRWUuSkhY=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/_-YuUr1MO0mXbCTot1YT3kSr1sKyzL9E_cWWGYUbyFV9BmBxW9AdTHzpeRj4HB18ng=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/6KlZmjt_QKYhmSCgGujYkjE41GfbdR0AAK25QdcjndGUA1_ofkpg8GDU7RjiWCf7I04=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/I8fIfVGv_fcffw-4WP0wfUkfkaC0A2v58bh3m9Ow5gCZod5aJM-K7_zLsRApSSxsN6A=w1024-h768-rw)
+| Project | My part | Scale |
+| --- | --- | --- |
+| [Bridge Race](#bridge-race) | New meta, levels and UI for A/B tests | 500M+ installs on Google Play |
+| [Stacky Dash](#stacky-dash) | New meta for A/B tests, support | 100M+ installs on Google Play |
+| [Photo Puzzle: Swap & Solve](#photo-puzzle-swap--solve) | My own game, from idea to release | 250 levels, 13 languages |
+| [Secrets of the Past](#secrets-of-the-past) | Port from web to Android, payments, LiveOps | 5 platforms in about a month |
+| [Pinball for Telegram](#pinball-for-telegram-mini-apps) | Whole client, level editor, autotests | 20+ levels built in the editor |
 
-## 4) Flying Island
-### https://apkcombo.com/flying-island/flying.island.tycoon.clicker/
+**Jump to:** [Live hits](#live-hits) · [Own game](#own-game) · [Commercial projects](#commercial-projects) · [Prototypes](#prototypes) · [iOS apps](#ios-apps) · [Tech stack](#tech-stack)
 
-![alt text](https://play-lh.googleusercontent.com/NySLxF22E_WkFn8qssO3RCTL-XAs7YoSBPGoZ-41U95nosg4C1DADgoM6d-3ZAC6QbwL=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/cVSj-MnnsxwdT6HIJt0D48TVOXqVpNNqFmQ4asZptP0eCbOjwJ1LylgZ6pZKNL0zyhw=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/iIuiK6RrsEx0AXuO3gnUUtID-UNz-jkoy6Fde7mKFjR1Gm7bUhdAMYRm9PoohLlDL5_h=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/mrIcMKEd57S7dErnQ9ecbw6uLtiQU_In0XK50rdv7CW_fx4LKD4EeOIlJXjQwBG1Uio=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/FfD7B8F5EsbINPWQrlKO6p_NH4UwSjzNDziEXPSmj0Ilgm9RPiBOxKKUqnO_7zUxPMeP=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/QX7c_aPGWICzXP2oCkheAbBl2xqzOGTPdxDjo7yfhCxriWsOFgCtt0SZRQ8oAzkdPsGY=w1024-h768-rw)
+## Live hits
 
-## 5) Body parts runner
-### https://apkcombo.com/body-parts-runner/body.parts.runner.fight/
+Worked on at Ollie Games. Both games are published by Supersonic Studios.
 
-![alt text](https://play-lh.googleusercontent.com/0JyuHo0ogYWdC36SJlZQYHo1fBjP7ZDHXe5VLzZ5xaE9Cp9_eehkllVZgpWUNQf11f_q=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/itjBVtJqcdMavR3QRen9OKi2SlYjs-QIcVogLZuv3PcQaF9JYvY7KN_pABfkIz8dFno=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/CmY5-kQudt4F818wZ0z-OVpcOtSYILk_7JhWfAHN376NG4KeTJ9mZYaFqhL8HhxRWA=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/k8J_xsOamcrm1pgZLm_8mXhvmC7mgebFu3Va4pWQaF0MLLgRvbrx91CnbG7g-TF2jYE=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/2-IHDSAgKu3G5QfGBn9ht0gjWa3pSh7UwK130xpGDA3Af3uZ-8D3rwFAtSaeVxcDrwE=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/KQ0ssNecuFxUpUCwCt3EXhyAtKLNl5DzuOzNBjuLCMQtD5iE2wO6RFyD5AKa_wwHDgAk=w1024-h768-rw)
+### Bridge Race
 
-## 6) Mighty Dragon Invader
-### https://apkcombo.com/mighty-dragon-invader/mighty.dragon.runner/
+**Hyper-casual race** · Unity · 500M+ installs · [Google Play](https://play.google.com/store/apps/details?id=com.Garawell.BridgeRace)
 
-![alt text](https://play-lh.googleusercontent.com/TKKRyAPBZ9r9Ot4B5y1ue4-ZMgLK4bqkYRNqFalnLwtKjq3h7WE7YzTZI1jDpNZaWxM=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/jvHXw_DZcAXfzjzjyPoA0EWABsLrvyhfxXM10k6py-RiJQaNhQZbVHcBYv35npDwgV8=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/G7gh1ZuHq4iSuEzro6VjkoKnACk5wv0Gj70cwZw2-mj08nZyBaxADL5zrK62dAS-W5c=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/lngRgxya6TpOR9SHZfGstiWhfx7_9j26D78lqn6d84WwgwiLZf4Cg06efM-E6Y2jSA=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/MU5mlspCE1YiUKslrGHvmDewVSRxrVnjHHGAOvLX06thjNoGPiP9RwoP37zeDKe_3Rhf=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/tywzJGD7fEi1et0Siq2aZrnhh0MIyd7w8_iYCE5Fj9km-aJcTBrBllilgPpMANJcPQ=w1024-h768-rw)
+Collect blocks of your colour, build bridges and reach the finish before your rivals.
 
-## 7) Terraforming Mars
-### https://apkcombo.com/terraforming-mars/com.GPG.TerraformingMars/
+- Built a new meta, new levels and new UI for A/B tests on the live audience.
+- The winning variant shipped in the release version.
 
-![alt text](https://play-lh.googleusercontent.com/UdGx9J4VXbF8dR257mH_IJDWpzV_RszdRK3XZp3YL7gXlUKLOySfk84PhPy73X3yeKI=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/e1qjCHQ9AQReMe1BuvwKdImNfnY9-Xni7vU9tAB5CpZ73fNBCmBdjotSjzIFodpnUhg=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/yDIkViY0xs_5EhGES1NhTCPIrNCjoISc2jaHrpYutgPK8QLvNTr9MrTtRvEY_BRfP8U=w1024-h768-rw)
+<p>
+  <img src="images/bridge-race-1.jpg" height="270" alt="Bridge Race — screenshot 1">
+  <img src="images/bridge-race-2.jpg" height="270" alt="Bridge Race — screenshot 2">
+  <img src="images/bridge-race-3.jpg" height="270" alt="Bridge Race — screenshot 3">
+  <img src="images/bridge-race-4.jpg" height="270" alt="Bridge Race — screenshot 4">
+  <img src="images/bridge-race-5.jpg" height="270" alt="Bridge Race — screenshot 5">
+</p>
 
-## 8) Plants Defence
-### https://apkcombo.com/plants-defence/com.TM.PlantsDefence/
+### Stacky Dash
 
-![alt text](https://play-lh.googleusercontent.com/kFzffYQoi3g_-51kJ9KfG2GC4D5Mrno-FXhoaSKjQvmHREe5JecCNzYjlu9p3rufJGX_=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/97KA-LLhU63I6NbBcQU1Gugbxj8zW4VlehyuQ6swAXMUImAtUFKbnXy0KLMW16J49_0=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/6qTy03_yn7_feZjpmvs-dsW1WUHaRp64EGy3QqoAlwiX89tyXuyF5MBAK85wkJXT99I=w1024-h768-rw)
-![alt text](https://play-lh.googleusercontent.com/YUMw-2MZpbRhOZysM092GfL5bHER9peRNFDj-A4I3ZxY6qtU3WQ6zkhCmD3bHuCSnQ=w1024-h768-rw)
+**Hyper-casual puzzle** · Unity · 100M+ installs · [Google Play](https://play.google.com/store/apps/details?id=com.Born2Play.StackyDash)
+
+Swipe through mazes, stack up tiles and use them to reach the finish.
+
+- Built a new meta for A/B tests.
+- Supported the live project.
+
+<p>
+  <img src="images/stacky-dash-1.jpg" height="270" alt="Stacky Dash — screenshot 1">
+  <img src="images/stacky-dash-2.jpg" height="270" alt="Stacky Dash — screenshot 2">
+  <img src="images/stacky-dash-3.jpg" height="270" alt="Stacky Dash — screenshot 3">
+  <img src="images/stacky-dash-4.jpg" height="270" alt="Stacky Dash — screenshot 4">
+  <img src="images/stacky-dash-5.jpg" height="270" alt="Stacky Dash — screenshot 5">
+</p>
+
+## Own game
+
+### Photo Puzzle: Swap & Solve
+
+**Jigsaw puzzle** · Cocos Creator, TypeScript · [Play in the browser](https://playgama.com/game/photo-puzzle-swap--solve)
+
+A picture is cut into pieces and shuffled. Swap the pieces, and the ones that fit stick together and move as a block.
+
+- 250 levels across 10 regions, from 2×2 to 8×8 boards, in 13 languages.
+- Integrated Playgama Bridge SDK, ads and leaderboards.
+- Reduced the size of the files downloaded at launch from 17.6 MB to 3.9 MB while preparing the Playgama release.
+
+<p>
+  <a href="https://playgama.com/game/photo-puzzle-swap--solve"><img src="images/photo-puzzle.jpg" width="600" alt="Photo Puzzle: Swap & Solve — cover"></a>
+</p>
+
+## Commercial projects
+
+### Secrets of the Past
+
+**Match-3** · Rightway Games
+
+- Ported the game from Facebook (web) to Android and released it on RuStore, Huawei AppGallery, Xiaomi GetApps, Bazaar and Facebook Gaming in about a month.
+- Wrote native Kotlin code for in-app purchases and payment handling in each store.
+- LiveOps: bug fixes, seasonal events, new features.
+
+### Pinball for Telegram Mini Apps
+
+**Web3 pinball** · Cocos Creator, TypeScript, Planck.js · sole client developer · not publicly available
+
+- Designed and wrote a level editor with visual obstacle setup and JSON export. The client built 20+ levels in it without a programmer.
+- Wrote automated gameplay tests that simulate ball launches to calibrate physics and level balance.
+- Integrated the backend API and custom analytics.
+
+### Chase runner playable ad
+
+**Playable ad** · Unity · for Unity Ads · client not disclosed
+
+- Built the whole playable: a runner where you escape from the police.
+- Fitted the build into 3.9 MB.
+
+### Other games I supported at Ollie Games
+
+#### Murder Cleaner
+
+**Arcade** · 1M+ installs · [Google Play](https://play.google.com/store/apps/details?id=com.GPG.MurderCleaner)
+
+<p>
+  <img src="images/murder-cleaner-1.jpg" height="270" alt="Murder Cleaner — screenshot 1">
+  <img src="images/murder-cleaner-2.jpg" height="270" alt="Murder Cleaner — screenshot 2">
+  <img src="images/murder-cleaner-3.jpg" height="270" alt="Murder Cleaner — screenshot 3">
+  <img src="images/murder-cleaner-4.jpg" height="270" alt="Murder Cleaner — screenshot 4">
+  <img src="images/murder-cleaner-5.jpg" height="270" alt="Murder Cleaner — screenshot 5">
+</p>
+
+#### Stair Challenge
+
+**Runner** · 500K+ installs · [Google Play](https://play.google.com/store/apps/details?id=com.PXS.STAIRCHALLENGE)
+
+<p>
+  <img src="images/stair-challenge-1.jpg" height="270" alt="Stair Challenge — screenshot 1">
+  <img src="images/stair-challenge-2.jpg" height="270" alt="Stair Challenge — screenshot 2">
+  <img src="images/stair-challenge-3.jpg" height="270" alt="Stair Challenge — screenshot 3">
+  <img src="images/stair-challenge-4.jpg" height="270" alt="Stair Challenge — screenshot 4">
+  <img src="images/stair-challenge-5.jpg" height="270" alt="Stair Challenge — screenshot 5">
+</p>
+
+Also: Fishing Empire, Zombie Sniper, Mining Rush (support) and Train Master (solo rework).
+
+## Prototypes
+
+I was the only developer on each of these, working with artists and a project manager. They were built to test an idea on a real audience and are no longer in the stores.
+
+### Ollie Games
+
+#### Plants Defence
+
+**Tower defense + farming** · solo developer · [archived listing](https://apkcombo.com/plants-defence/com.TM.PlantsDefence/)
+
+Grow plants on the farm beds, then place them as towers along the path to stop enemy waves.
+
+<p>
+  <img src="images/plants-defence-1.jpg" height="270" alt="Plants Defence — screenshot 1">
+  <img src="images/plants-defence-2.jpg" height="270" alt="Plants Defence — screenshot 2">
+  <img src="images/plants-defence-3.jpg" height="270" alt="Plants Defence — screenshot 3">
+  <img src="images/plants-defence-4.jpg" height="270" alt="Plants Defence — screenshot 4">
+</p>
+
+#### Terraforming Mars
+
+**Arcade idle** · solo developer · [archived listing](https://apkcombo.com/terraforming-mars/com.GPG.TerraformingMars/)
+
+Mine resources on Mars and build up a colony for the settlers.
+
+<p>
+  <img src="images/terraforming-mars-1.jpg" height="270" alt="Terraforming Mars — screenshot 1">
+  <img src="images/terraforming-mars-2.jpg" height="270" alt="Terraforming Mars — screenshot 2">
+  <img src="images/terraforming-mars-3.jpg" height="270" alt="Terraforming Mars — screenshot 3">
+</p>
+
+Also: Air Traffic Controller (solo).
+
+### SquareDino
+
+#### Constructor Factory
+
+**Arcade idle** · solo developer · [archived listing](https://apkcombo.com/constructor-factory/constructor.factory.bricks/)
+
+Run a toy-brick factory: refill the tanks, buy machines, sell finished sets and upgrade the character.
+
+<p>
+  <img src="images/constructor-factory-1.jpg" height="270" alt="Constructor Factory — screenshot 1">
+  <img src="images/constructor-factory-2.jpg" height="270" alt="Constructor Factory — screenshot 2">
+  <img src="images/constructor-factory-3.jpg" height="270" alt="Constructor Factory — screenshot 3">
+  <img src="images/constructor-factory-4.jpg" height="270" alt="Constructor Factory — screenshot 4">
+  <img src="images/constructor-factory-5.jpg" height="270" alt="Constructor Factory — screenshot 5">
+</p>
+
+#### Seek and Fit Puzzle
+
+**2D puzzle** · solo developer · [archived listing](https://apkcombo.com/seek-and-fit-puzzle/com.mistplay.puzzle/)
+
+Riddle scenes in a hand-drawn style: work out what each character is missing and give them the right item.
+
+<p>
+  <img src="images/seek-and-fit-puzzle-1.jpg" height="270" alt="Seek and Fit Puzzle — screenshot 1">
+  <img src="images/seek-and-fit-puzzle-2.jpg" height="270" alt="Seek and Fit Puzzle — screenshot 2">
+  <img src="images/seek-and-fit-puzzle-3.jpg" height="270" alt="Seek and Fit Puzzle — screenshot 3">
+  <img src="images/seek-and-fit-puzzle-4.jpg" height="270" alt="Seek and Fit Puzzle — screenshot 4">
+  <img src="images/seek-and-fit-puzzle-5.jpg" height="270" alt="Seek and Fit Puzzle — screenshot 5">
+</p>
+
+#### Healthy Food Sim
+
+**Cooking simulator** · solo developer · [archived listing](https://apkcombo.com/healthy-food-sim/healthy.food.sim/)
+
+Take an order, pick the vegetables, slice them, plate the dish and get a rating from the customer.
+
+<p>
+  <img src="images/healthy-food-sim-1.jpg" height="270" alt="Healthy Food Sim — screenshot 1">
+  <img src="images/healthy-food-sim-2.jpg" height="270" alt="Healthy Food Sim — screenshot 2">
+  <img src="images/healthy-food-sim-3.jpg" height="270" alt="Healthy Food Sim — screenshot 3">
+  <img src="images/healthy-food-sim-4.jpg" height="270" alt="Healthy Food Sim — screenshot 4">
+  <img src="images/healthy-food-sim-5.jpg" height="270" alt="Healthy Food Sim — screenshot 5">
+</p>
+
+#### Flying Island
+
+**Idle tycoon** · solo developer · [archived listing](https://apkcombo.com/flying-island/flying.island.tycoon.clicker/)
+
+Keep an island in the air: buy fuel, hire gatherers and hunters, upgrade the island.
+
+<p>
+  <img src="images/flying-island-1.jpg" height="270" alt="Flying Island — screenshot 1">
+  <img src="images/flying-island-2.jpg" height="270" alt="Flying Island — screenshot 2">
+  <img src="images/flying-island-3.jpg" height="270" alt="Flying Island — screenshot 3">
+  <img src="images/flying-island-4.jpg" height="270" alt="Flying Island — screenshot 4">
+  <img src="images/flying-island-5.jpg" height="270" alt="Flying Island — screenshot 5">
+</p>
+
+#### Body Parts Runner
+
+**Runner** · solo developer · [archived listing](https://apkcombo.com/body-parts-runner/body.parts.runner.fight/)
+
+Collect body parts along the track, assemble a fighter and send it into the ring.
+
+<p>
+  <img src="images/body-parts-runner-1.jpg" height="270" alt="Body Parts Runner — screenshot 1">
+  <img src="images/body-parts-runner-2.jpg" height="270" alt="Body Parts Runner — screenshot 2">
+  <img src="images/body-parts-runner-3.jpg" height="270" alt="Body Parts Runner — screenshot 3">
+  <img src="images/body-parts-runner-4.jpg" height="270" alt="Body Parts Runner — screenshot 4">
+  <img src="images/body-parts-runner-5.jpg" height="270" alt="Body Parts Runner — screenshot 5">
+</p>
+
+#### Mighty Dragon Invader
+
+**Runner with a boss fight** · solo developer · [archived listing](https://apkcombo.com/mighty-dragon-invader/mighty.dragon.runner/)
+
+Grow a dragon by beating enemies and dodging traps, defeat the wizard and steal the princess.
+
+<p>
+  <img src="images/mighty-dragon-invader-1.jpg" height="270" alt="Mighty Dragon Invader — screenshot 1">
+  <img src="images/mighty-dragon-invader-2.jpg" height="270" alt="Mighty Dragon Invader — screenshot 2">
+  <img src="images/mighty-dragon-invader-3.jpg" height="270" alt="Mighty Dragon Invader — screenshot 3">
+  <img src="images/mighty-dragon-invader-4.jpg" height="270" alt="Mighty Dragon Invader — screenshot 4">
+  <img src="images/mighty-dragon-invader-5.jpg" height="270" alt="Mighty Dragon Invader — screenshot 5">
+</p>
+
+## iOS apps
+
+Native Swift apps, 2018–2021.
+
+| Company | Apps |
+| --- | --- |
+| UnitBean | Leika, Euroobuv (shoe store), Papa Panda, food delivery and insurance services |
+| FoodTechLab | Sushi Vesla and Blinberi (food ordering and delivery) |
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Engines | Unity, Cocos Creator |
+| Languages | C#, TypeScript, Swift, Kotlin (native plugins) |
+| Architecture | SOLID, MVC / MVVM / MVP, ECS, Zenject, UniTask, R3 |
+| Unity | Addressables, DOTween, Spine, URP, Localization, WebGL |
+| Platforms | Android, iOS, HTML5, Telegram Mini Apps, playable ads |
+| Monetization and analytics | In-App Purchases, IronSource, Unity Ads, AppMetrica, Firebase, Adjust |
